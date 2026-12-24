@@ -16,7 +16,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/tradplus/TradPlusAdSDK-SPM.git",
-            .exact("15.20.1")
+            .upToNextMinor(from: "15.21.0")
         ),
         .package(
             url: "https://github.com/MagniteEngineering/swift-package-manager.git",
@@ -36,8 +36,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "TPMagniteAdapter",
-            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Magnite/releases/download/15.20.0/TPMagniteAdapter-15.20.0.xcframework.zip",
-            checksum: "2bcb6b5b7d78ca98794b7bd29811ff30d60a85baf58e16589ed5cffc7dfb4f46"
+            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Magnite/releases/download/15.21.0/TPMagniteAdapter-15.21.0.xcframework.zip",
+            checksum: "b6751cda60a5769d3548d69545afebb36ce9c865160e05f0fd8d2311658853ef"
         ),
     ]
 )
